@@ -1,0 +1,6 @@
+data/
+label-software-plan.md
+.claude/
+.env*
+node_modules/
+.next/
